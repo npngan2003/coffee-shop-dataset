@@ -37,6 +37,7 @@ Chỉ liệt kê những công cụ thực tế đã sử dụng trong project.
 - Chuẩn bị dữ liệu phục vụ phân tích.
 
 6. Data Analysis & Reporting, Key Findings and Suggested Strategy
+
 Xem chi tiết [Data Analysis and Reporting](https://canva.link/rte6zsr8ggmfxdt)
 
 7. Dashboard – Báo cáo trực quan
